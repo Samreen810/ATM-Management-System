@@ -1,0 +1,12 @@
+{
+    "1001": {
+        "name": "Ravi",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "balance": 119000.0
+    },
+    "1002": {
+        "name": "Sam",
+        "pin": "0b14d501a594442a01c6859541bcb3e59e3c6d9c8a2e6f7b8a7f4f4f8e9f0a1b",
+        "balance": 15000
+    }
+}
